@@ -1,0 +1,22 @@
+# Terraform local files
+**/.terraform/*
+.terraform.lock.hcl
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Variable files that may contain secrets
+*.tfvars
+!terraform.tfvars.example
+
+# SSH private keys
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+
+# OS / Editor files
+.DS_Store
+.vscode/
